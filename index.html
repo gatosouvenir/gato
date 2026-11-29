@@ -129,7 +129,7 @@ function openProduct(i) {
   $("#dlg").innerHTML = `<button class="x" aria-label="Tutup" onclick="dlg.close()">×</button>
     <div class="dg">${img(p.img, p.name)}<div class="info"><h3>${esc(p.name)}</h3><div>${rp(p.price)}</div>
     <p style="color:var(--mute)">${esc(p.desc || "")}</p><p>Sizes: ${esc(p.sizes || "-")}</p>
-    <a class="btn" href="https://wa.me/${SITE.whatsapp}?text=${msg}" target="_blank" rel="noopener">Order via WhatsApp</a></div></div>`;
+    <a class="btn" href="https://wa.me/${SITE.whatsapp}?text=${msg}" target="_blank" rel="noopener">Order Here</a></div></div>`;
   $("#dlg").showModal();
 }
 function setFilter(id) { filter = id; location.hash = "shop"; render(); }
